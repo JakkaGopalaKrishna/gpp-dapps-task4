@@ -9,8 +9,6 @@ This task requires you to:
 4. Interact with a DApp (Uniswap recommended)
 5. Document everything with screenshots and reflection
 
-**Total estimated time**: 5-7 hours
-**Deadline**: January 3, 2026, 4:59 PM (23 hours remaining)
 
 ---
 
